@@ -40,28 +40,27 @@ This version does not use dead dependencies, so it's better.
 From the project root:
 
 ### **3D‑accelerated version (Flash Player 11.6+)**
+```
 ./build.sh 3D        # macOS / Linux
 build.bat 3D         # Windows
-
-Code
+```
 
 Produces:
-
+```
 bin/Scratch.swf
-
-Code
+```
 
 ### **Compatibility version (Flash Player 10.2+)**
+```
 ./build.sh           # macOS / Linux
 build.bat            # Windows
 
-Code
+```
 
 Produces:
-
+```
 bin/ScratchFor10.2.swf
-
-Code
+```
 
 Both builds use the same source code but different compiler settings.
 
@@ -99,16 +98,15 @@ To debug:
 
 ## Project Structure
 
-src/                ActionScript source code
-libs/               Third‑party SWC libraries
-FlexSDK/            Bundled Apache Flex SDK (self‑contained)
-config-10.2.xml     Compiler config for compatibility build
-config-11.6.xml     Compiler config for 3D build
-build.sh            macOS/Linux build script
-build.bat           Windows build script
-bin/                Output SWFs
 
-Code
+`src/                ActionScript source code`  
+`libs/               Third‑party SWC libraries`  
+`FlexSDK/            Bundled Apache Flex SDK (self‑contained)`  
+`config-10.2.xml     Compiler config for compatibility build`  
+`config-11.6.xml     Compiler config for 3D build`  
+`build.sh            macOS/Linux build script`  
+`build.bat           Windows build script`  
+`bin/                Output SWFs`  
 
 ---
 
