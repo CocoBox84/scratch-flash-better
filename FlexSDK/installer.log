@@ -1,0 +1,24 @@
+Installer path: C:\Users\ninoe\AppData\Roaming\org.apache.flex.installapacheflex\Local Store\Win64
+Installer version 3.3.2 (windows)
+Available Memory: 49061888 (64-bit)
+Using Locale: en_US
+Fetched the SDK download mirror URL from the CGI.
+SDK version Apache Flex SDK 4.16.1
+AIR version 31.0
+Flash Player version 31.0
+Creating Apache Flex home
+Creating temporary directory
+Downloading Apache Flex SDK from: https://dlcdn.apache.org/flex/4.16.1/binaries/apache-flex-sdk-4.16.1-bin.zip
+Verifying Apache Flex SDK MD5 Signature
+The Apache Flex SDK MD5 Signature of the downloaded files matches the reference. The file is valid.
+Uncompressing: C:\Users\ninoe\OneDrive\Desktop\flex\temp\apache-flex-sdk-4.16.1-bin.zip
+Finished uncompressing: C:\Users\ninoe\OneDrive\Desktop\flex\temp\apache-flex-sdk-4.16.1-bin.zip
+Downloading 2.2.zip from: https://github.com/swfobject/swfobject/archive
+Validating download: C:\Users\ninoe\OneDrive\Desktop\flex/in/swfobject_2_2.zip
+Download complete
+Downloading OSMF2_0.swc?format=raw from: https://sourceforge.net/adobe/flexsdk/code/HEAD/tree/trunk/frameworks/libs
+Validating download: C:\Users\ninoe\OneDrive\Desktop\flex/frameworks/libs/osmf.swc
+Installing frameworks configuration files configured for use with an IDE
+C:\Users\ninoe\OneDrive\Desktop\flex is now an IDE compatible folder
+Unable to clean up temporary installation directories
+Installation complete

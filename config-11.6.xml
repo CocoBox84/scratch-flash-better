@@ -1,0 +1,27 @@
+<flex-config>
+    <compiler>
+        <source-path>
+            <path-element>src</path-element>
+        </source-path>
+
+        <library-path>
+            <path-element>libs/as3corelib.swc</path-element>
+            <path-element>libs/blooddy_crypto.swc</path-element>
+            <path-element>libs/grabcut.swc</path-element>
+
+            <!-- Add Flex framework SWCs -->
+            <path-element>FlexSDK/frameworks/libs/framework.swc</path-element>
+            <path-element>FlexSDK/frameworks/libs/mx/mx.swc</path-element>
+        </library-path>
+
+        <define>
+            <name>SCRATCH::allow3d</name>
+            <value>true</value>
+        </define>
+
+        <define>
+            <name>SCRATCH::revision</name>
+            <value>'dev'</value>
+        </define>
+    </compiler>
+</flex-config>
